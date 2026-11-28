@@ -37,7 +37,7 @@ Includes structured notes, curated resources, and example projects.
 
 - **10 – Testing in FastAPI**  
   Write tests using `pytest`, utilize fixtures vs. class-style setups, and create clean, maintainable tests.
-  You can find a python project with test file in it and learn the basics with it. You can find it [here](https://github.com/zhudiana/Movie_Logger_CLI/blob/main/main.py)
+  You can find a python project with test file in it and practice the basics with it. You can find it [here](https://github.com/zhudiana/Movie_Logger_CLI/blob/main/main.py).
 
 ---
 
