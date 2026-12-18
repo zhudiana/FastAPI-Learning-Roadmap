@@ -9,6 +9,7 @@ Includes structured notes, curated resources, and example projects.
 
 - **01 – Python Fundamentals**  
   Build a solid foundation in functions, OOP, type hints, data structures, virtual environments, and CLI tools.
+  You can find important python concepts [here](https://github.com/zhudiana/Python-notes)
 
 - **02 – FastAPI Setup & Basics**  
   Learn to install FastAPI, write endpoints using path and query parameters, define Pydantic models, and explore auto-generated docs (Swagger UI / ReDoc).
@@ -36,6 +37,7 @@ Includes structured notes, curated resources, and example projects.
 
 - **10 – Testing in FastAPI**  
   Write tests using `pytest`, utilize fixtures vs. class-style setups, and create clean, maintainable tests.
+  You can find a python project with test file in it and practice the basics with it. You can find it [here](https://github.com/zhudiana/Movie_Logger_CLI/blob/main/main.py).
 
 ---
 
