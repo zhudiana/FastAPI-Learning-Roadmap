@@ -1,11 +1,11 @@
-# 🚀 FastAPI Learning Roadmap
+# FastAPI Learning Roadmap
 
-📚 A complete roadmap to mastering FastAPI — from Python fundamentals to advanced backend development.  
+A complete roadmap to mastering FastAPI — from Python fundamentals to advanced backend development.  
 Includes structured notes, curated resources, and example projects.
 
 ---
 
-##  What’s Inside
+## What’s Inside
 
 - **01 – Python Fundamentals**  
   Build a solid foundation in functions, OOP, type hints, data structures, virtual environments, and CLI tools.
@@ -41,7 +41,7 @@ Includes structured notes, curated resources, and example projects.
 
 ---
 
-##  How to Use This Roadmap
+## How to Use This Roadmap
 
 1. Start from **Python Fundamentals**, unless you're already confident in them.
 2. Progress through each section in order, working through the **notes** and applying them hands-on.
@@ -50,15 +50,15 @@ Includes structured notes, curated resources, and example projects.
 
 ---
 
-##  Resources
+## Resources
 
-- [FastAPI Official Docs](https://fastapi.tiangolo.com)  
-- [SQLAlchemy ORM Docs](https://docs.sqlalchemy.org)  
-- [Pydantic Validation Guide](https://docs.pydantic.dev)  
+- [FastAPI Official Docs](https://fastapi.tiangolo.com)
+- [SQLAlchemy ORM Docs](https://docs.sqlalchemy.org)
+- [Pydantic Validation Guide](https://docs.pydantic.dev)
 
 ---
 
-##  Goal
+## Goal
 
 By following this roadmap, you'll build scalable, secure APIs with FastAPI, backed by PostgreSQL, migrations, authentication, and solid testing practices.
 
